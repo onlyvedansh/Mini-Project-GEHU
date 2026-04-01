@@ -1,14 +1,31 @@
-# QuantumPredict — AI Market Prediction Platform
+# <Name of Project >
 
 A full-stack Django application with Deep Learning (LSTM, GRU, Transformer) 
 and Machine Learning (Random Forest, XGBoost) models for market price forecasting.
 
-## 🚀 Quick Setup
+
+##  Quick Setup
 
 ### 1. Install Python dependencies
 ```bash
 pip install -r requirements.txt
 ```
+## Start server directly
+```bash
+->run ./run.bat 
+  >(runs python manage.py makemigrations market_app)
+  it scans the model.py file and create migration file.
+  Think of it like this — you wrote database table designs in Python (models.py), this command        reads those designs and converts them into instructions that the database can understand.
+
+  >(runs python manage.py migrate)
+  Actually executes those instructions and creates the real database tables.
+
+  >(runs python manage.py runserver)
+  Starts the website so you can open it in a browser.
+  at localhost , i.e   http://127.0.0.1:8000 
+```
+
+#OR DO IT MANUALLY
 
 ### 2. Initialize the database
 ```bash
@@ -33,7 +50,7 @@ http://127.0.0.1:8000
 
 ---
 
-## 📊 How to Use
+##  How to Use
 
 ### Step 1 — Upload Data
 - Go to **Data** tab
